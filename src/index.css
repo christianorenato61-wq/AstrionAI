@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/* ==========================================
+   ASTRION — GLOBAL STYLES
+========================================== */
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+
+  color-scheme: dark;
+  background: #09090f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* ELEMENTOS */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+  color: #ffffff;
+  background: #8954ed;
+}
+
+/* BARRA DE ROLAGEM */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+  background: #8c79a744;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8c79a788;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ACESSIBILIDADE */
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #8954ed;
+  outline-offset: 2px;
+}
